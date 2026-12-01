@@ -88,7 +88,7 @@ body::before{content:"";position:absolute;top:0;left:0;right:0;height:52px;z-ind
 <body>
 <main>
 <h1>🎬 Cinema a Roma <span class="by">by Claudio</span></h1>
-<div class="sub">Programmazione di lunedì 30 novembre 2026. Scegli film, cinema e orario.</div>
+<div class="sub">Programmazione di martedì 1 dicembre 2026. Scegli film, cinema e orario.</div>
 <h2 style="color:var(--tx)">Cerca cinema</h2>
 <div class="srch"><input id="q" type="search" placeholder="Nome del cinema o zona, es. Adriano" autocomplete="off"><button id="go">Cerca</button></div>
 <div id="cres"></div>
@@ -106,19 +106,19 @@ body::before{content:"";position:absolute;top:0;left:0;right:0;height:52px;z-ind
 </div>
 <div id="mod" hidden><div class="mbox"><button id="mx" aria-label="Chiudi">✕</button><div id="mc"></div></div></div>
 <details><summary>Tutti i cinema di Roma (<span id="cnt"></span>)</summary><div id="all" class="m" style="margin-top:8px;line-height:1.8"></div></details>
-<p class="note">Orari di lunedì 30 novembre 2026, presi da Nottola Sera e, per i film che Nottola non riporta, da MyMovies, aggiornati in automatico ogni giorno. Sono aggiornati 59 film: gli altri hanno la scritta «orari sul sito» e, nella scheda, il link agli orari di oggi su MyMovies. Gli incassi sono totali in Italia e non si aggiornano da soli. Il prezzo è indicato solo dove il sito lo riporta. La prenotazione è dimostrativa, non fa nessun pagamento. “VO” indica la versione originale con sottotitoli.</p>
+<p class="note">Orari di martedì 1 dicembre 2026, presi da Nottola Sera e, per i film che Nottola non riporta, da MyMovies, aggiornati in automatico ogni giorno. Sono aggiornati 55 film: gli altri hanno la scritta «orari sul sito» e, nella scheda, il link agli orari di oggi su MyMovies. Gli incassi sono totali in Italia e non si aggiornano da soli. Il prezzo è indicato solo dove il sito lo riporta. La prenotazione è dimostrativa, non fa nessun pagamento. “VO” indica la versione originale con sottotitoli.</p>
 </main>
 <script src="extra.js"></script>
 <script>
 var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda","Battistini"],ANT:["Antares","Montesacro"],ATL:["Atlantic","Tuscolano",6.5],AUG:["Augustus – Welcome To Rome","Altre zone"],AZS:["Azzurro Scipioni","Prati"],BAR:["Barberini","Centro"],BRO:["Broadway","Centocelle"],CAR:["Caravaggio","Parioli"],CAS:["Casa del Cinema","Villa Borghese"],DPI:["Dei Piccoli","Villa Borghese"],CIN:["Cineland","Ostia"],DEL:["Delle Provincie","Nomentano"],DOR:["Doria","Trionfale"],EDE:["Eden","Prati"],EUR:["Eurcine Multisala","EUR"],FAR:["Farnese","Centro"],FCE:["FCE Majestic","Centro"],GIU:["Giulio Cesare","Prati"],GRE:["Greenwich","Testaccio"],JOL:["Jolly","Altre zone"],MAD:["Madison","Ostiense"],MIG:["Mignon","Salario"],LUX:["Multisala Lux","Trieste"],ODE:["Multisala Odeon","Vigna Clara"],AQU:["Nuovo Cinema Aquila","Pigneto"],OLI:["Nuovo Olimpia","Centro"],SAC:["Nuovo Sacher","Trastevere"],INT:["Intrastevere","Trastevere"],ATE:["Nuovo Teatro Ateneo","Sapienza"],PSL:["Palazzo San Lorenzo","Altre zone"],QF:["Quattro Fontane","Centro"],SAV:["Savoy","Trieste"],DON:["Teatro Don Bosco","Don Bosco"],SCR:["The Screen Cinemas Roma Ottavia","Ottavia",6.7],SPM:["The Space Cinema Moderno","Centro",6.7],SPP:["The Space Cinema Parco de’ Medici","Portuense",6.7],TIB:["Tibur","San Lorenzo"],TIZ:["Tiziano","Flaminio"],TRI:["Trianon","Tuscolano"],TRO:["Troisi","Trastevere"],UPL:["UCI Parco Leonardo","Fiumicino"],UPR:["UCI Porta di Roma","Porta di Roma"],UES:["UCI Roma Est","Roma Est"],ULM:["UCI Luxe Maximo","Laurentina"]};
 /*DATA_START*/var D=[
 ["Ragione e Sentimento","Drammatico",""],
-["Caro mondo crudele","Drammatico","UPR 20:50;UES 20:50;UPL 20:40"],
+["Caro mondo crudele","Drammatico","UPR 20:50;UES 20:50"],
 ["Primetime","Drammatico",""],
-["Clayface","Horror · Azione (VM 14)","UPR 22:25;UES 22:00;UPL 23:10"],
+["Clayface","Horror · Azione (VM 14)","UPR 22:25;UES 22:00"],
 ["Wildwood – I segreti del bosco proibito","Animazione","MAD 21:30"],
 ["L’assurda storia della Gialappa’s Band","Documentario",""],
-["Je So’ Pazzo","Biografico","TIZ 10:30 18:30;DON 17:00"],
+["Je So’ Pazzo","Biografico","TIZ 10:30 18:30"],
 ["Klara e il Sole","Drammatico · Fantascienza",""],
 ["L’estranea","Thriller","ADR 10:30 21:50;MAD 10:30 19:30"],
 ["Naza","Documentario",""],
@@ -143,7 +143,7 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Coyote vs. Acme","Animazione · Commedia",""],
 ["Ritorno a Buenos Aires","Drammatico",""],
 ["Una storia","Drammatico","TIZ 20:30"],
-["Balcanica","Drammatico","ULM 16:00 17:50 19:30"],
+["Balcanica","Drammatico",""],
 ["Nessun dolore","Drammatico",""],
 ["Santiago – Un cammino per ricominciare","Drammatico · Commedia",""],
 ["I figli della scimmia","Drammatico",""],
@@ -189,7 +189,7 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Prima della rivoluzione","In programmazione",""],
 ["La Gradiva","In programmazione","INT 19:15v;GRE 16:00v;OLI 18:10v"],
 ["It Ends","In programmazione",""],
-["Wild Horse Nine","In programmazione","ADR 17:40 20:15;BAR 19:15v 21:30v;LUX 17:50 22:30;SCR 18:30;SPP 16:25;TRI 21:00;MAD 17:15 19:25 21:35;EUR 17:20 19:35 21:45;INT 20:00 22:15v;ALH 10:30 16:00 20:20;GIU 16:30 17:30v 21:30v;TIB 15:45 18:00 22:00v;FAR 10:30 17:15 19:15v;GRE 16:15 18:40 21:00v;MIG 16:00 18:50 21:15;QF 10:30 16:30 19:00v 19:00 21:15v;DON 19:00"],
+["Wild Horse Nine","In programmazione","ADR 17:40 20:15;BAR 19:15v 21:30v;LUX 17:50 22:30;SCR 18:30;SPP 16:25;TRI 21:00;MAD 17:15 19:25 21:35;EUR 17:20 19:35 21:45;INT 20:00 22:15v;ALH 10:30 16:00 20:20;GIU 16:30 17:30v 21:30v;TIB 15:45 18:00 22:00v;FAR 10:30 17:15 19:15v;GRE 16:15 18:40 21:00v;MIG 16:00 18:50 21:15;QF 10:30 16:30 19:00 19:00v 21:15v;DON 19:00"],
 ["Shaun, Vita da Pecora: Operazione Z.U.C.C.A.","In programmazione",""],
 ["Nina Roza","In programmazione",""],
 ["M - Il mostro di Dusseldorf (versione restaurata)","In programmazione",""],
@@ -198,7 +198,7 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Ozzy & Black Sabbath - Back to the Beginning","In programmazione",""],
 ["Cortometraggi","In programmazione",""],
 ["Spettacolo Musicale","In programmazione","AND 18:45 21:20"],
-["Mustang","In programmazione","SPP 19:15;UPR 18:50;UES 18:40;GIU 21:45;TIB 16:00 18:00 20:00;MIG 18:30;SAC 16:00;UPL 18:50"],
+["Mustang","In programmazione","SPP 19:15;UPR 18:50;UES 18:40;GIU 21:45;TIB 16:00 18:00 20:00;MIG 18:30;SAC 16:00"],
 ["Anteprima","In programmazione","AZS 19:00"],
 ["Hybe Cheering Party","In programmazione",""],
 ["Elon Musk Unveiled: the Tesla Experiment","In programmazione",""],
@@ -215,7 +215,7 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Nel silenzio delle stanze","In programmazione",""],
 ["Dio ride","In programmazione","ADR 17:30 20:00;ATL 17:15;BRO 15:50;DOR 21:45;JOL 15:00 17:10;LUX 15:30 20:10;SPP 18:00;TRI 17:50 20:10;UPR 10:30 15:40;UES 10:30 15:40;MAD 15:05 17:15 19:25 21:35;ANT 10:30 18:30 21:45;EUR 15:15 17:10 19:20 21:15;INT 10:30 15:30 17:45;ALH 16:00 18:10;EDE 10:30 15:00;GIU 10:30 15:15 17:25 19:35 21:45;MIG 10:30 16:15 20:30;SAC 10:30 18:15;CIN 16:10;UPL 16:00"],
 ["Seventeen World Tour New","In programmazione",""],
-["Minotaur","In programmazione",""],
+["Minotaur","In programmazione","TRO 17:00 20:00"],
 ["The Social - Il prezzo della verità","In programmazione","TIZ 16:30"],
 ["La Terra del Fuoco","In programmazione",""],
 ["Le due sorelle","In programmazione",""],
@@ -340,7 +340,7 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Hunger Games - L'alba sulla mietitura","In programmazione","ADR 15:00 18:00 21:00;AND 17:30 21:00;ATL 10:30 15:00 18:00 21:00;BAR 14:30v 15:00v 16:50v 18:00v 21:00v;BRO 21:10;DOR 18:30 21:30;JOL 17:10 22:10;LUX 16:00 18:00v 19:00 21:00v 22:00;ODE 16:00 22:00;SCR 18:00 21:15;SPM 17:30 18:00 20:50;SPP 14:30 14:45 15:30 16:35 17:55 19:00 19:55 20:30 21:15 21:30;TRI 15:30 18:30 21:30;UPR 14:20 15:10 16:20 20:20 21:30 22:10;UES 14:20 15:30 17:50 20:10 21:30 22:10;ULM 14:10 15:40 17:40 20:10 21:10 22:10;CIN 16:30 18:30 20:00;UPL 17:20 20:25 21:00 22:10"],
 ["Ramayana – La nascita di una leggenda","In programmazione",""],
 ["The Echo Chamber","In programmazione",""],
-["Il destino dell'ape","In programmazione","ULM 15:30"],
+["Il destino dell'ape","In programmazione",""],
 ["Puan","In programmazione",""],
 ["Ozi - La voce della foresta","In programmazione",""],
 ["Runa Simi","In programmazione",""],
@@ -366,7 +366,7 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Limonov","In programmazione",""],
 ["Your Name.","In programmazione",""],
 ["Holy Wood Dust","In programmazione",""],
-["Gli anni del padre","In programmazione","UPR 14:00 15:30 18:20;UES 14:10 16:00 18:20;UPL 16:10 18:05"],
+["Gli anni del padre","In programmazione","UPR 14:00 15:30 18:20;UES 14:10 16:00 18:20"],
 ["Your Name (10° anniversario)","In programmazione",""],
 ["Un giorno migiiore","In programmazione",""],
 ["Corto che Passione!","In programmazione",""],
@@ -377,7 +377,7 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Le nuove disavventure di Cliff Booth","In programmazione","UPR 15:00 18:10 21:20"],
 ["La notte delle fragole","In programmazione","ADR 15:00 17:00 20:40;AND 17:00 19:00 21:20;ATL 15:00 17:00 19:40;BAR 14:30 16:10 19:45 21:30;BRO 17:50 19:30;DOR 16:00 18:00 20:00;JOL 10:30 16:40 18:30 20:15;LUX 16:00 18:00 20:30 22:30;ODE 16:00 18:00 20:30 22:30;SCR 17:15 21:15;SPM 15:05 18:25 22:00;SPP 14:05 16:35 17:25 19:00 20:05 21:20;TRI 16:00 18:00 20:00;UPR 14:05 17:40 19:10 21:40;UES 14:40 17:40 19:10 21:40;ULM 14:05 16:10 19:10 21:40;ANT 16:00 18:00 20:00;EUR 15:30 17:30 21:30;SAV 16:00 18:00 20:00;FCE 10:30;CIN 16:30 18:30 20:30;UPL 16:30 19:10 22:05"],
 ["Il risveglio di Boiúna","In programmazione",""],
-["il risveglio di Boiùna","In programmazione","LUX 22:30;SPP 14:00 22:30;UPR 22:45;CIN 21:40;UPL 22:50"],
+["il risveglio di Boiùna","In programmazione","LUX 22:30;SPP 14:00 22:30;UPR 22:45"],
 ["Hexe - Il regno delle streghe","In programmazione",""],
 ["Lorenzo - L'incredibile avventura di Jovanotti","In programmazione","ADR 15:00 19:00;ATL 19:30;BAR 10:30 14:30 18:10;JOL 15:00;LUX 22:00;ODE 16:00 22:30;SCR 10:30 19:25 21:15;SPM 15:00 21:00;SPP 14:10 16:20 18:40 21:00 22:25;TRI 22:30;UPR 20:30;UES 20:30;ULM 18:40;CIN 16:30 18:30;UPL 20:30"],
 ["Radio Praga - Le onde della libertà","In programmazione","FAR 19:30v;DEL 10:30 16:00"],
@@ -392,11 +392,11 @@ var CIN={ADR:["Adriano","Prati",7.2],ALH:["Alhambra","Aurelio"],AND:["Andromeda"
 ["Werner Herzog. Radical Dreamer","In programmazione","LUX 16:00v 20:20v;ODE 15:45 20:10;EDE 17:10"],
 ["Sabrina","In programmazione",""],
 ["Tutto l'Universo","In programmazione",""],
-["La Furia","In programmazione","AZS 19:00"],
+["La Furia","In programmazione",""],
 ["Bellissima","In programmazione","OLI 16:00"],
 ["Ritorno alla vita","In programmazione",""],
-["Alice nel paese dei coloni","In programmazione","SAC 20:45v"],
-["Ken il Guerriero - Il Film","In programmazione","AND 16:45 19:00 21:15v 21:30;SPP 19:00;UPL 18:40 19:30 21:10;UPR 18:40 21:10"],
+["Alice nel paese dei coloni","In programmazione",""],
+["Ken il Guerriero - Il Film","In programmazione",""],
 ["Tra due Mondi","In programmazione","OLI 20:40v"],
 ["Alice nel Paese dei Coloni","In programmazione","SAC 20:45v"],
 ["Ken il guerriero - Il film (rimasterizzato) - 40° annniversario","In programmazione","AND 16:45 19:00 21:15v 21:30;LUX 10:30 18:10 22:30;UPR 18:40 21:10;UES 18:30 21:20;MAD 15:30 17:30 21:35"],
